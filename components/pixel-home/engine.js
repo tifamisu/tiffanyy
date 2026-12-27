@@ -317,6 +317,25 @@ export function mountPixelHome(root, opts = {}) {
     },
     objects: [
       {
+        // A framed care notebook and Flor, the Florence companion.
+        id: "florence", kind: "wall", hit: { x: 102, y: 8, w: 47, h: 24 }, spot: { x: 104, y: 128 },
+        draw(t, hl) {
+          const harbor = "#405163", paper = "#f7f6f0", oat = "#d5d4c7", sage = "#9ea197";
+          R(103, 9, 45, 22, hl ? UX.LIL2 : "#cbc0e6"); R(105, 11, 41, 18, paper);
+          P(125, 8, harbor); R(125, 7, 1, 3, harbor);
+          // Flor's small round ears, glasses and neutral expression.
+          R(109, 16, 13, 10, harbor); R(110, 17, 11, 8, "#fffdf6");
+          R(110, 14, 4, 4, harbor); R(111, 15, 2, 2, oat);
+          R(118, 14, 4, 4, harbor); R(119, 15, 2, 2, oat);
+          R(111, 19, 4, 3, harbor); R(117, 19, 4, 3, harbor); R(115, 20, 2, 1, harbor);
+          P(112, 20, paper); P(118, 20, paper); P(116, 23, harbor); R(111, 25, 10, 2, "#6d8194");
+          // A little flower and a labelled care journal.
+          R(125, 23, 7, 5, oat); R(125, 23, 7, 1, harbor); R(128, 18, 1, 5, sage);
+          P(127, 18, sage); P(129, 19, sage); P(128, 15, "#6d8194"); R(126, 16, 5, 1, "#6d8194"); P(128, 17, "#6d8194"); P(128, 16, paper);
+          text("FLOR", 130, 12, harbor); R(135, 20, 8, 7, harbor); R(136, 21, 6, 5, paper); R(137, 22, 4, 1, sage); R(137, 24, 4, 1, sage);
+        },
+      },
+      {
         id: "easel", kind: "floor", hit: { x: 28, y: 36, w: 38, h: 70 }, spot: { x: 46, y: 114 }, base: 104,
         block: { x: 30, y: 98, w: 32, h: 6 },
         draw(t) {
@@ -1133,7 +1152,7 @@ export function mountPixelHome(root, opts = {}) {
         <div class="ph-links">
           ${hasFull ? `<button class="ph-btn ph-more" data-more="${fullId}">FULL PROJECT ↓</button>` : ""}
           ${it.music && internalMusic ? `<button class="ph-btn ph-music-in">${music ? "❚❚ PAUSE MUSIC" : "♪ PLAY MUSIC"}</button>` : ""}
-          ${(it.links || []).map((l) => `<a class="ph-btn" href="${esc(l.href)}" target="_blank" rel="noopener noreferrer">${esc(l.label)}</a>`).join("")}
+          ${(it.links || []).map((l) => `<a class="ph-btn" href="${esc(l.href)}"${l.href.startsWith("/") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(l.label)}</a>`).join("")}
         </div>
       </div>
       <div class="ph-win-foot">

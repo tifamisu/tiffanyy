@@ -26,7 +26,7 @@ export const ROOMS = {
     icon: "✦",
     hash: "uiux",
     pickSub: "twin tails · pastel studio",
-    intro: "Interfaces, motion and game art. AIsle0, tidalBYTE, Apple Collapse, illustration and Roblox plushies.",
+    intro: "Interfaces, motion and game art. Florence, AIsle0, tidalBYTE, Apple Collapse, illustration and Roblox plushies.",
     greet: "welcome to my ui/ux studio ✦ the walls are an 8pt grid. walk up to anything, or click it!",
     theme: {
       bg: "#f6f3ff", paper: "#ffffff", ink: "#4a4566", accent: "#8f73ff",
@@ -66,6 +66,25 @@ export const ROOMS = {
 /* Cards. key = "<room>.<object id>" (object ids are set in engine.js) */
 export const ITEMS = {
   /* ═════════ UI/UX ═════════ */
+  "ux.florence": {
+    label: "Florence · care, handled",
+    file: "florence.case",
+    kicker: "PRODUCT DESIGN · AGENTIC AI · DEC 2026",
+    title: "Florence — Care, handled.",
+    stats: ["4-HOUR TAKE-HOME", "ADVANCED TO FINAL ROUND"],
+    blurb:
+      "A caregiving AI agent designed for the exhausted parent: capture observations in iMessage, turn them into actionable care records, and prepare for appointments without giving up control.",
+    bullets: [
+      "Prioritized quiet competence over novelty with a voice-first mobile experience, a care notebook and a simple Now / Next / Can wait checklist",
+      "Designed a source-grounded medical one-pager workflow with review, correction and explicit approval before sharing",
+      "Created the Florence brand, Flor's pixel character states, a botanical progress system and accessible light and night interfaces",
+    ],
+    imgs: ["/florence/brand.jpg", "/florence/connected.jpg", "/florence/character.jpg"],
+    links: [
+      { label: "READ CASE STUDY →", href: "/florence" },
+      { label: "TRY THE PROTOTYPE ↗", href: "https://florence-prototype-two.vercel.app/" },
+    ],
+  },
   "ux.monitor": {
     label: "AIsle0 · TAMUHack",
     file: "aisle0_final.fig",

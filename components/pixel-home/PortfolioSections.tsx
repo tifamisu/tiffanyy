@@ -152,7 +152,7 @@ function Card({ room, it, i, featured, onOpen, showMissing }:
           <p className="ps-blurb">{it.blurb}</p>
           {!!it.bullets?.length && <ul>{it.bullets.map((b) => <li key={b}>{b}</li>)}</ul>}
           <div className="ps-links">
-            {(it.links || []).map((l) => <a key={l.href} className="ps-btn" href={l.href} target="_blank" rel="noopener noreferrer">{l.label}</a>)}
+            {(it.links || []).map((l) => <a key={l.href} className="ps-btn" href={l.href} target={l.href.startsWith("/") ? undefined : "_blank"} rel={l.href.startsWith("/") ? undefined : "noopener noreferrer"}>{l.label}</a>)}
             <button className="ps-btn ps-btn-ghost" onClick={() => goto(room, it.obj)}>walk to it in the room ↑</button>
           </div>
         </div>
