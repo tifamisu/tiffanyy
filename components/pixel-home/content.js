@@ -168,18 +168,24 @@ export const ITEMS = {
   "mkt.poster": {
     label: "TIDAL hackathon websites",
     file: "tidal_sites.psd",
-    kicker: "TIDAL @ TAMU · VISUAL DESIGN",
+    kicker: "TIDAL @ TAMU · VISUAL & INTERACTION DESIGN",
     title: "TIDAL hackathon websites",
-    stats: ["ADOBE SPONSORSHIP", "1,000+ REGISTRATIONS", "+120% ATTENDANCE"],
+    stats: ["SPRING '27 · WIP", "ADOBE SPONSORSHIP ('26)", "1,000+ REGISTRATIONS ('26)", "+120% ATTENDANCE ('26)"],
     blurb:
-      "Two seasons of TIDAL's hackathon sites. I designed the mascots, illustrations and branding, then worked side by side with the web devs to bring them to life.",
+      "A collection of TIDAL hackathon websites across seasons. I design the mascots, illustrations and branding, working with web developers to bring the events to life. My newest site, TIDALHack Spring '27, is a work in progress.",
     bullets: [
+      "TIDALHack '27 (WIP): an illustrated hot-spring check-in experience with Pebble, interactive characters and objects, collectible stamps that can be placed on the page, and a sound toggle",
       "tidalBYTE '26: the site helped us land Adobe as a sponsor",
       "TIDALHack '26: 1,000+ registrations and +120% attendance",
     ],
-    imgs: ["/tidalbyte-site.png", "/tidal-site.png", "/tidal1.webp", "/tidal2.webp", "/tidal3.webp", "/tidal4.webp", "/tidal5.webp", "/tidal6.webp", "/tidal7.webp"],
-    imgLinks: { "/tidalbyte-site.png": "https://f26.tidaltamu.com/", "/tidal-site.png": "https://s26.tidaltamu.com/" },
+    imgs: ["/tidalhack-s27-hero.jpg", "/tidalbyte-site.png", "/tidalhack-s27-spring.jpg", "/tidal-site.png", "/tidal1.webp", "/tidal2.webp", "/tidal3.webp", "/tidal4.webp", "/tidal5.webp", "/tidal6.webp", "/tidal7.webp"],
+    imgLinks: {
+      "/tidalhack-s27-hero.jpg": "https://tif-tidalhack-s27.vercel.app/",
+      "/tidalbyte-site.png": "https://f26.tidaltamu.com/",
+      "/tidal-site.png": "https://s26.tidaltamu.com/",
+    },
     links: [
+      { label: "TIDALHACK '27 · WIP ↗", href: "https://tif-tidalhack-s27.vercel.app/" },
       { label: "TIDALBYTE '26 →", href: "https://f26.tidaltamu.com/" },
       { label: "TIDALHACK '26 →", href: "https://s26.tidaltamu.com/" },
     ],
